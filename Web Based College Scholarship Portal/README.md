@@ -82,6 +82,3 @@ http://127.0.0.1:5000
 *(Add homepage, admin panel, and application form screenshots here)*
 
 ---
-
-## 📜 License
-This project is licensed under the MIT License.
